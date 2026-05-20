@@ -22,9 +22,9 @@ impl NotBlazingSort for Vec<String> {
         while swapped {
             swapped = false;
 
-            for i in 0..self.len()-1 {
+            for i in 0..self.len() - 1 {
                 if self[i] > self[i + 1] {
-                    self.swap(i, i +1);
+                    self.swap(i, i + 1);
                     swapped = true;
                 }
             }
