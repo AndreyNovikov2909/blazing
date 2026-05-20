@@ -1,0 +1,30 @@
+[package]
+name = "br_1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "hello"
+path = "src/weak1/2hello.rs"
+
+[[bin]]
+name = "ba01"
+path = "src/weak1/3bytecount.rs"
+
+[[bin]]
+name = "ba02"
+path = "src/weak1/4bytecount.rs"
+
+[[bin]]
+name = "ba03"
+path = "src/weak1/5sortargumnets.rs"
+
+[[bin]]
+name = "ba04"
+path = "src/weak1/6overflow.rs"
+
+[[bin]]
+name = "ba05"
+path = "src/weak1/7pixels.rs"
